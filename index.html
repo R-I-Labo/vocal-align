@@ -22,14 +22,14 @@ aside section{border-radius:8px;padding:2px;border:2px solid transparent}aside s
 .lab{font-weight:700;font-size:13px;display:flex;justify-content:space-between;align-items:center;margin-bottom:3px}.btn{position:relative;display:inline-flex;align-items:center;min-height:24px;padding:0 9px;font-size:13px}.btn input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
 .card{background:var(--bg);border:1px solid var(--line);border-left:5px solid var(--hf);border-radius:6px;padding:3px 6px 4px;margin-bottom:4px}.gd{border-left-color:var(--g)}.sg{border-left-color:var(--s)}.card.cur{outline:2px solid var(--h);outline-offset:-1px}
 .card .r{gap:4px}.card button{min-height:24px;padding:0 7px;font-size:12px;font-weight:600;border-radius:5px}.nm{flex:1;border:0!important;background:none!important;color:inherit!important;padding:0!important;text-align:left;overflow:hidden;text-overflow:ellipsis;font-size:14px!important;font-weight:600;white-space:nowrap}.card .ms{width:24px;padding:0}.card .ms[aria-pressed=true]{background:var(--sel);color:#17161b;border-color:#17161b}
-.vol{flex:1}.vol input{display:block;height:18px}.vol .mt{height:3px}
+#nz{margin:0 0 5px}#nz label{display:grid;grid-template-columns:92px 1fr 52px;gap:6px;align-items:center;font-size:12px;font-weight:500;height:22px}#nz input{width:100%;min-width:0;height:18px}#nz output{text-align:right;font-variant-numeric:tabular-nums}#nz span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vol{flex:1}.vol input{display:block;height:18px}.vol .mt{height:3px}
 .hint{color:var(--dim);font-size:13px;margin:0 0 4px;padding:6px 8px;border:1.5px dashed var(--line);border-radius:6px}#save{margin-top:auto;width:100%;flex:none}
 #rw{grid-area:roll;position:relative;overflow:hidden;background:var(--roll);outline-offset:-3px}#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
 #dz{position:absolute;inset:0;display:grid;grid-template:3fr 1fr/1fr 1fr;grid-template-areas:'g h' 's h';gap:12px;padding:16px;background:color-mix(in srgb,var(--bg) 85%,transparent)}#dz div{border:3px dashed;border-radius:14px;display:grid;place-content:center;font-size:clamp(17px,2.6vw,28px);font-weight:800}#dz div.over{background:var(--roll);border-style:solid}
 footer{grid-area:bot;background:var(--pan);border-top:1px solid var(--line);padding:4px 12px 5px}
 .tabs{display:flex;gap:16px;min-height:32px;align-items:center}.tabs>button{border:0;border-radius:0;background:none;color:var(--dim);min-height:28px;padding:0 0 1px;border-bottom:3px solid transparent;font-weight:600}.tabs>button[aria-selected=true]{color:var(--ink);border-color:var(--sel)}
 #bl{display:flex;gap:18px;justify-content:space-between;height:17px;margin-top:5px;font-size:12px;line-height:17px;color:var(--dim)}#bl span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#st{flex:none;max-width:100%}#tipb{flex:1;min-width:0}#sco{margin-left:auto}#st.err{color:var(--h);font-weight:700}#sco{gap:0}#sco button{min-height:26px;padding:0 9px;font-size:13px}
-.low{display:flex;gap:18px;align-items:start}.ins{display:flex;gap:4px;align-items:start;flex:none;border-right:1px solid var(--line);padding-right:14px}.ins b{width:78px;white-space:pre-line;font-size:13px;line-height:1.35;font-weight:600;padding-top:2px;overflow-wrap:anywhere}.ins .col{display:grid;gap:4px;padding-top:2px}.ins .col button{min-height:28px;padding:0 9px;font-size:13px}
+.low{display:flex;gap:18px;align-items:start}.ins{display:flex;gap:4px;align-items:start;flex:none;border-right:1px solid var(--line);padding-right:14px}.ins b{width:78px;white-space:pre-line;font-size:13px;line-height:1.35;font-weight:600;padding-top:2px;overflow-wrap:anywhere}.ins .col{display:grid;grid-template-columns:auto auto;gap:4px;padding-top:2px}.ins .col #clr{grid-column:span 2}.ins .col button{min-height:28px;padding:0 9px;font-size:13px}
 .pn{display:flex;flex-wrap:wrap;gap:4px 12px;flex:1}.two{display:grid;grid-template-rows:auto auto;grid-auto-flow:column;grid-auto-columns:minmax(0,152px);gap:3px 12px}.set{display:block;font-size:12px;font-weight:500}.set>span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:15px}.set select,.set input[type=text]{width:100%;min-height:27px;padding:0 6px;font-size:13px;user-select:text;-webkit-user-select:text}.set.no{opacity:.4}.set.ck{display:flex;align-items:center;gap:7px;font-size:13px;min-height:42px}.set.ck span{white-space:normal}
 .kc{width:66px;text-align:center}.kc output{display:block;font-size:12px;line-height:15px;font-variant-numeric:tabular-nums;white-space:nowrap}.dial{position:relative;display:block;width:42px;height:42px;margin:0 auto;border-radius:50%;cursor:ns-resize;touch-action:none}.dial svg{display:block;width:100%;height:100%;fill:none;stroke-linecap:round}.dial input{position:absolute;inset:0;opacity:0;pointer-events:none}.dial:has(input:focus-visible){outline:2px solid var(--g);outline-offset:1px}.no .dial{cursor:default}
 #time{border:1px solid var(--line);min-width:104px;text-align:center}.hf{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:500}.hf input{width:62px;padding:3px 6px;user-select:text;-webkit-user-select:text}.hf input#bar{width:44px}
@@ -48,14 +48,14 @@ footer{grid-area:bot;background:var(--pan);border-top:1px solid var(--line);padd
 <div class="seg"><button id="zo" aria-label="Zoom out">−</button><button id="zf" data-t>Fit</button><button id="zi" aria-label="Zoom in">+</button></div></header>
 <aside><section data-drop="song"><div class="lab"><span data-t>Song</span><label class="btn"><span data-t>Open</span><input type="file" id="fs" accept="audio/*,.wav,.mp3,.m4a" aria-label="Open song"></label></div><div id="sc"></div></section>
 <section data-drop="guide"><div class="lab"><span data-t>Guide</span><label class="btn"><span data-t>Open</span><input type="file" id="fg" accept="audio/*,.wav" aria-label="Open guide"></label></div><div id="gc"></div></section>
-<section data-drop="harm"><div class="lab"><span data-t>Harmonies</span><label class="btn"><span data-t>Add</span><input type="file" id="fh" accept="audio/*,.wav" multiple aria-label="Add harmonies"></label></div><div id="trs"></div></section>
+<section data-drop="harm"><div class="lab"><span data-t>Harmonies</span><label class="btn"><span data-t>Add</span><input type="file" id="fh" accept="audio/*,.wav" multiple aria-label="Add harmonies"></label></div><div id="nz" hidden><label><span id="cB"></span><input type="range" id="gB" min="-30" max="12" step="0.5" value="0"><output></output></label><label><span id="cS"></span><input type="range" id="gS" min="-30" max="12" step="0.5" value="0"><output></output></label></div><div id="trs"></div></section>
 <button id="save" class="main" data-t>Export ALL</button></aside>
 <main id="rw" tabindex="0" aria-label="Piano roll"><canvas id="cv"></canvas><div id="dz" hidden><div data-drop="guide" style="color:var(--g);grid-area:g" data-t>Guide</div><div data-drop="harm" style="color:var(--h);grid-area:h" data-t>Harmony</div><div data-drop="song" style="color:var(--s);grid-area:s;font-size:16px" data-t>Song</div></div><div id="toast" role="status" hidden></div></main>
 <footer><div class="tabs" role="tablist"><button id="t0" role="tab" aria-controls="pT" aria-selected="true" data-t>Timing</button><button id="t1" role="tab" aria-controls="pP" aria-selected="false" data-t>Pitch</button><button id="t2" role="tab" aria-controls="pG" aria-selected="false" data-t>Settings</button><div id="sco" class="seg" role="group" hidden><button data-s="all" data-t>All tracks</button><button data-s="track" data-t>This track</button><button data-s="notes" data-t>Selected notes</button></div></div>
-<div class="low"><div class="ins"><b id="info"></b><label class="set kc"><span data-t>Move</span><input type="range" id="nT" min="-500" max="500" step="1" value="0"><output></output></label><label class="set kc"><span data-t>Tune</span><input type="range" id="nP" min="-1200" max="1200" step="10" value="0"><output></output></label><div class="col"><button id="off" data-t aria-pressed="false">Protect</button><button id="clr" data-t>Reset</button></div></div>
+<div class="low"><div class="ins"><b id="info"></b><label class="set kc"><span data-t>Move</span><input type="range" id="nT" min="-500" max="500" step="1" value="0"><output></output></label><label class="set kc"><span data-t>Tune</span><input type="range" id="nP" min="-1200" max="1200" step="10" value="0"><output></output></label><label class="set kc"><span data-t>Level</span><input type="range" id="nG" min="-30" max="12" step="0.5" value="0"><output></output></label><div class="col"><button id="spl">Split</button><button id="off" data-t aria-pressed="false">Protect</button><button id="clr" data-t>Reset</button></div></div>
 <div class="pn" id="pT" role="tabpanel"><label class="set kc"><span data-t>Tightness</span><input type="range" id="sS" min="0" max="100" value="100"><output id="oS"></output></label><label class="set kc"><span data-t>Range</span><input type="range" id="sR" min="100" max="1000" step="50" value="300"><output id="oR"></output></label><div class="two"><label class="set"><span data-t>Flexibility</span><select id="sF"><option value="1" data-t>Whole phrase</option><option value="2" data-t>Note starts</option><option value="3" data-t>Smooth</option><option value="4" selected data-t>Fine</option><option value="5" data-t>Finest</option></select></label><label class="set"><span data-t>Lyrics</span><select id="aC"><option value="full" data-t>Same as guide</option><option value="energy" data-t>Different</option></select></label><label class="set"><span data-t>Stretch engine</span><select id="aE"><option value="wsola">WSOLA</option><option value="psola">PSOLA</option><option value="smith">Signalsmith Stretch</option><option value="vocoder" data-t>Phase vocoder</option><option value="vari" data-t>Varispeed</option></select></label></div></div>
 <div class="pn" id="pP" role="tabpanel" hidden><div class="two"><label class="set"><span data-t>Match pitch</span><select data-p="on"><option value="0" data-t>Off</option><option value="1" data-t>On</option></select></label><label class="set"><span data-t>Harmony</span><select data-p="harm"><option value="0" data-t>As sung</option><option value="3" data-t>3rd above</option><option value="-3" data-t>3rd below</option><option value="5" data-t>5th above</option><option value="-5" data-t>5th below</option><option value="7" data-t>7th above</option><option value="-7" data-t>7th below</option></select></label><label class="set sung"><span data-t>Smart pitch</span><select data-p="smart"><option value="tune" data-t>Match unison, tune the rest</option><option value="unison" data-t>Match unison only</option><option value="all" data-t>Match all to guide</option></select></label><label class="set sung"><span data-t>Target mode</span><select data-p="target"><option value="nearest" data-t>Nearest octave</option><option value="absolute" data-t>Absolute</option><option value="relative" data-t>Relative</option><option value="mono" data-t>Monotone</option></select></label></div><label class="set kc"><span data-t>Max diff.</span><input type="range" data-p="diff" min="0" max="100"><output></output></label><label class="set kc"><span data-t>Target</span><input type="range" data-p="amt" min="0" max="100"><output></output></label><label class="set kc"><span data-t>Vibrato</span><input type="range" data-p="detail" min="0" max="100"><output></output></label><label class="set kc"><span data-t>Transpose</span><input type="range" data-p="trans" min="-1200" max="1200" step="10"><output></output></label><label class="set kc"><span data-t>Formant</span><input type="range" data-p="form" min="-6" max="6" step="0.5"><output></output></label></div>
-<div class="pn" id="pG" role="tabpanel" hidden><div class="two"><label class="set"><span data-t>Language</span><select id="lang"><option value="en">English</option><option value="ja">日本語</option></select></label><label class="set"><span data-t>Export format</span><select id="bit"><option value="16">16-bit</option><option value="24" selected>24-bit</option><option value="32">32-bit float</option></select></label><label class="set"><span data-t>Frame rate</span><select id="fps"><option>23.976</option><option>24</option><option>25</option><option value="29.97df">29.97 DF</option><option>29.97</option><option selected>30</option></select></label><label class="set"><span data-t>Timecode at start</span><input type="text" id="tc0" value="00:00:00:00" inputmode="numeric" spellcheck="false" autocomplete="off"></label><label class="set"><span data-t>Follow playhead</span><select id="fol"><option value="off" data-t>Off</option><option value="page" data-t>Page by page</option><option value="center" data-t>Keep centered</option></select></label><label class="set ck"><input type="checkbox" id="tip" checked><span data-t>Show hints</span></label><label class="set ck"><input type="checkbox" id="ret"><span data-t>Return to start on stop</span></label></div></div></div><div id="bl"><span id="tipb"></span><span id="st" role="status"></span></div></footer>
+<div class="pn" id="pG" role="tabpanel" hidden><div class="two"><label class="set"><span data-t>Language</span><select id="lang"><option value="en">English</option><option value="ja">日本語</option></select></label><label class="set"><span data-t>Export format</span><select id="bit"><option value="16">16-bit</option><option value="24" selected>24-bit</option><option value="32">32-bit float</option></select></label><label class="set"><span data-t>Frame rate</span><select id="fps"><option>23.976</option><option>24</option><option>25</option><option value="29.97df">29.97 DF</option><option>29.97</option><option selected>30</option></select></label><label class="set"><span data-t>Timecode at start</span><input type="text" id="tc0" value="00:00:00:00" inputmode="numeric" spellcheck="false" autocomplete="off"></label><label class="set"><span data-t>Follow playhead</span><select id="fol"><option value="off" data-t>Off</option><option value="page" data-t>Page by page</option><option value="center" data-t>Keep centered</option></select></label><label class="set ck"><input type="checkbox" id="tip" checked><span data-t>Show hints</span></label><label class="set ck"><input type="checkbox" id="ret"><span data-t>Return to start on stop</span></label></div><div style="align-self:center"><button id="wipe"></button></div></div></div><div id="bl"><span id="tipb"></span><span id="st" role="status"></span></div></footer>
 <script id="smith" type="text/plain">
 /* Signalsmith Stretch 1.3.2 (npm: signalsmith-stretch). MIT License. Copyright (c) Geraint Luff / Signalsmith Audio Ltd.
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. */
@@ -107,7 +107,7 @@ function features(x, sr, tick) {
     for (let k = a; k < z; k++) w.push(k < ed[b + 1] ? (k - ed[b]) / (ed[b + 1] - ed[b]) : (ed[b + 2] - k) / (ed[b + 2] - ed[b + 1]));
     if (!w.length) w.push(1); fb.push([a, w]);
   }
-  const M = new Float32Array(T * NB), db = new Float32Array(T);
+  const M = new Float32Array(T * NB), db = new Float32Array(T), hi4 = new Float32Array(T), hi2 = new Float32Array(T), low = new Float32Array(T), pw = new Float32Array(T), K = [100, 500, 2200, 4200, Math.min(14000, sr * 0.48)].map(f => Math.round(f * n / sr));
   const put = (t, k0) => {
     let tot = 0;
     for (let b = 0; b < NB; b++) {
@@ -120,6 +120,9 @@ function features(x, sr, tick) {
       M[t * NB + b] = e; tot += e;
     }
     db[t] = 10 * Math.log10(tot + 1e-12);
+    /* 息と歯擦音の見分けに使う帯域ごとの割合 */
+    let s = 1e-12; const B = [0, 0, 0, 0]; for (let b = 0; b < 4; b++) { for (let k = K[b]; k < K[b + 1]; k++) { const q = n - k, r = k0 ? (im[k] + im[q]) / 2 : (re[k] + re[q]) / 2, i = k0 ? (re[q] - re[k]) / 2 : (im[k] - im[q]) / 2; B[b] += r * r + i * i; } s += B[b]; }
+    low[t] = B[0] / s; hi2[t] = (B[2] + B[3]) / s; hi4[t] = B[3] / s; pw[t] = 10 * Math.log10(s);
   };
   for (let t = 0; t < T; t += 2) {
     re.fill(0); im.fill(0);
@@ -145,7 +148,32 @@ function features(x, sr, tick) {
     for (let t = 0; t < T; t++) if (act[t]) v += (C[t * NC + c] - m) ** 2; v = Math.sqrt(v / (k || 1)) || 1;
     for (let t = 0; t < T; t++) C[t * NC + c] = (C[t * NC + c] - m) / v;
   }
-  return { T, act, e, flux, C };
+  return { T, act, e, flux, C, low, hi2, hi4, pw };
+}
+/* 息（ブレス）と歯擦音の区間を探す。f0 は無音に近い所まで含めて測ったもの */
+function noises(F, f0) {
+  const T = F.T, so = Float32Array.from(F.pw).sort(), ref = so[Math.floor(T * .97)], fl = so[Math.floor(T * .05)], br = [], si = [];
+  const run = (ok, gap, f) => { let a = -1, z = -1; for (let t = 0; t <= T; t++) { if (t < T && ok(t)) { if (a < 0) a = t; z = t; } else if (a >= 0 && (t === T || t - z > gap)) { f(a, z + 1); a = -1; } } };
+  if (ref < -90) return { br, si };
+  /* 歯擦音：2.2kHz より上にほとんどの力が集まる */
+  const S = new Uint8Array(T); run(t => F.pw[t] > ref - 42 && F.hi2[t] > .74 && F.hi4[t] > .05 && F.low[t] < .15, 1, (a, b) => { if (b - a < 6 || b - a > 90) return; let mx = -200; for (let t = a; t < b; t++) mx = Math.max(mx, F.pw[t]); if (mx < ref - 32) return; si.push([a, b]); S.fill(1, a, b); });
+  /* 息：音程がなく、声より小さく、ある程度続く雑音。言葉の途中の子音は短いか、前後に切れ目がない */
+  const min = Math.max(fl + 7, ref - 52), quiet = (a, b) => { let n = 0; for (let t = Math.max(0, a); t < Math.min(T, b); t++) if (F.pw[t] < min) n++; return n; };
+  run(t => !S[t] && !f0[t] && F.pw[t] > min && F.pw[t] < ref - 9 && F.low[t] < .7, 4, (a, b) => {
+    const n = b - a; if (n > 260) return; const edge = a < 8 || quiet(a - 12, a) >= 5 || quiet(b, b + 12) >= 5; if (n < (edge ? 36 : 40)) return;
+    let mx = -200, e = 0, lw = 0; for (let t = a; t < b; t++) { mx = Math.max(mx, F.pw[t]); e += F.pw[t] / n; lw += F.low[t] / n; } if (mx > ref - 12 || lw > .55) return;
+    /* 破裂音の余韻は平均より頭だけ突き出る。声の余韻は減る一方 */
+    let pk = 0, pre = 200, late = -200; for (let t = a; t < b; t++) { if (F.pw[t] > e + 7) pk++; if (t > a + n * .25) late = Math.max(late, F.pw[t]); } for (let t = Math.max(0, a - 6); t < a + n * .25; t++) pre = Math.min(pre, F.pw[t]);
+    if (late - pre < 4 || mx - late > 3 || pk && pk < 6 && !edge) return; br.push([a, b]);
+  });
+  return { br, si };
+}
+/* 1トラック分の解析。息はフレーズから切り離し、単独の区間（br）として音符の列に加える */
+function look(x, sr, a, b) {
+  const F = features(x, sr, a), so = Float32Array.from(F.pw).sort(), lim = Math.max(so[Math.floor(F.T * .05)] + 5, so[Math.floor(F.T * .97)] - 54), fa = pitch(x, sr, F.act.map((v, t) => v || F.pw[t] > lim ? 1 : 0), b), N = noises(F, fa), f0 = fa.map((v, t) => F.act[t] ? v : 0);
+  let ph = phrases(F.act); for (const [u, v] of N.br) ph = ph.flatMap(p => v <= p.a || u >= p.b ? [p] : [{ a: p.a, b: u }, { a: v, b: p.b }].filter(q => q.b - q.a > 5));
+  const notes = notesOf(F, f0, ph); N.br.forEach(([u, v], i) => { const nx = notes.find(n => n.a >= v - 1), pv = notes.findLast(n => n.b <= u + 1); notes.push({ a: u, b: v, ph: -1 - i, m: (nx || pv || { m: 60 }).m, uv: true, br: true }); });
+  return { F, ph, f0, notes: notes.sort((p, q) => p.a - q.a), si: N.si };
 }
 /* 有声区間をフレーズにまとめる */
 function phrases(act) {
@@ -277,10 +305,15 @@ function timeMap(T, sh, notes, strength, ed) {
   const o = new Float64Array(T + 1), y = new Float64Array(T + 1), inP = new Uint8Array(T + 1); let pe = 0, pv = 0;
   const adj = (i, j) => notes[j] && notes[j].ph === notes[i].ph, W = i => ed[i]?.off ? 0 : 1;
   const ramp = (a, b, v0, v1) => { for (let i = a; i < b; i++) y[i] = v0 + (v1 - v0) * (i - a) / (b - a); };
+  const own = i => [(ed[i]?.s || 0) / 1000 / FR, (ed[i]?.e || 0) / 1000 / FR];
   notes.forEach((n, i) => {
-    const e = ed[i] || {}, s0 = (e.s || 0) / 1000 / FR, s1 = (e.e || 0) / 1000 / FR, w0 = adj(i, i - 1) ? Math.min(W(i), W(i - 1)) : W(i), w1 = adj(i, i + 1) ? Math.min(W(i), W(i + 1)) : W(i), L = n.b - n.a;
-    for (let k = n.a; k < n.b; k++) { const q = (k - n.a) / L; y[k] = (w0 + (w1 - w0) * q) * strength * sh[k] + s0 + (s1 - s0) * q; inP[k] = 1; }
-    if (!adj(i, i - 1)) ramp(pe, n.a, pv, y[n.a]); pe = n.b; pv = y[n.b - 1];
+    if (n.br) return; const [s0, s1] = own(i), w0 = adj(i, i - 1) ? Math.min(W(i), W(i - 1)) : W(i), w1 = adj(i, i + 1) ? Math.min(W(i), W(i + 1)) : W(i), L = n.b - n.a;
+    for (let k = n.a; k < n.b; k++) { const q = (k - n.a) / L; y[k] = (w0 + (w1 - w0) * q) * strength * sh[k] + s0 + (s1 - s0) * q; }
+  });
+  notes.forEach((n, i) => {
+    /* 息は伸縮させず、次の歌い出しと一緒に動かす。前の音との差は手前の無音で吸収し、足りない分だけ息に割り振る */
+    if (n.br) { const [s0, s1] = own(i), L = n.b - n.a, nx = notes.find((q, j) => j > i && !q.br), to = !W(i) ? 0 : nx && nx.a - n.b < 120 ? y[nx.a] : pe && n.a - pe < 120 ? pv : 0, room = (n.a - pe) * .6, from = !W(i) ? 0 : pe ? pv + Math.max(-room, Math.min(room, to - pv)) : to; for (let k = n.a; k < n.b; k++) { const q = (k - n.a) / L; y[k] = from + (to - from) * q + s0 + (s1 - s0) * q; } }
+    inP.fill(1, n.a, n.b); if (!adj(i, i - 1)) ramp(pe, n.a, pv, y[n.a]); pe = n.b; pv = y[n.b - 1];
   });
   ramp(pe, T + 1, pv, 0);
   o[0] = 0; for (let i = 1; i <= T; i++) o[i] = Math.max(i + y[i], o[i - 1] + (inP[i] ? 0.35 : 0.04));
@@ -446,7 +479,6 @@ async function produce(ch, sr, f0, map, plan, formant, engine, tick, getM) {
 </script>
 <script id="wsrc" type="text/plain">
 let G = null, GN = []; const TR = new Map(), mono = c => { if (c.length < 2) return c[0]; const x = new Float32Array(c[0].length); for (const y of c) for (let i = 0; i < x.length; i++) x[i] += y[i] / c.length; return x; };
-const look = (x, sr, a, b) => { const F = features(x, sr, a), ph = phrases(F.act), f0 = pitch(x, sr, F.act, b); return { F, ph, f0, notes: notesOf(F, f0, ph) }; };
 let Mod, line = Promise.resolve(); const getM = () => Mod ||= SignalsmithStretch().then(M => { M._main(); return M; });
 onmessage = ({ data }) => { line = line.then(() => handle(data)); };
 async function handle(m) {
@@ -459,7 +491,7 @@ async function handle(m) {
       const t = TR.get(m.id); if (!t.F) Object.assign(t, look(mono(t.ch), t.sr, say(0, .4), say(.4, .55)));
       const key = m.range + m.cue; if (!t.m || t.key !== key) { t.m = match(G, t.F, m.range, say(.55, 1), m.cue); t.key = key; }
       let sh = smooth(t.F, t.m, t.ph, m.ms || 35); if (!m.ms) sh = stiffen(sh, t.m, t.ph, t.notes, m.how, GN);
-      postMessage({ id: m.id, ver: m.ver, T: t.F.T, sh, f0: t.f0, notes: t.notes.map(n => ({ ...n, solo: !!t.ph[n.ph].solo })) });
+      postMessage({ id: m.id, ver: m.ver, T: t.F.T, sh, f0: t.f0, notes: t.notes.map(n => ({ ...n, solo: !!t.ph[n.ph]?.solo })), si: t.si });
     }
     else if (m.cmd === 'render' && TR.has(m.id)) { const t = TR.get(m.id), out = await produce(t.ch, t.sr, t.f0, m.map, m.plan, m.form, m.engine, say(0, 1), getM); postMessage({ id: m.id, ver: m.ver, out }, out.map(c => c.buffer)); }
   } catch (e) { postMessage({ id: m.id, ver: m.ver, err: String(e && e.message || e) }); }
@@ -472,7 +504,7 @@ let guide = null, song = null, tracks = [], cur = 0, sel = new Set(), demo = tru
 /* ピッチ設定は 全体 P < トラック t.ps < 音符 ed[i].p の順に上書きされる */
 const P = { on: 0, harm: 0, smart: 'tune', target: 'nearest', diff: 10, amt: 100, detail: 0, trans: 0, form: 0 }; let key = Array(12).fill(true);
 const wk = new Worker(URL.createObjectURL(new Blob([$('smith').textContent + $('dsp').textContent + $('wsrc').textContent], { type: 'text/javascript' })));
-const T = () => tracks[cur];
+const T = () => tracks[cur], B = { br: 0, si: 0 };
 
 /* ---------- 言葉 ---------- */
 const JA = {
@@ -480,7 +512,7 @@ const JA = {
   Timing: 'タイミング', Pitch: 'ピッチ', Settings: '設定', 'All tracks': '全トラック', 'This track': 'このトラック', 'Selected notes': '選んだ音', Tightness: '強さ', Flexibility: '伸縮の細かさ', Range: '範囲', Lyrics: '歌詞', 'Same as guide': 'ガイドと同じ', Different: 'ガイドと違う', 'Stretch engine': '伸縮エンジン',
   'Whole phrase': 'フレーズ単位', 'Note starts': '音の頭', Smooth: 'ゆるやか', Fine: '細かい', Finest: '最も細かい',
   'Match pitch': 'ピッチ合わせ', Off: 'オフ', On: 'オン', 'As sung': '歌ったまま', '3rd above': '上3度', '3rd below': '下3度', '5th above': '上5度', '5th below': '下5度', '7th above': '上7度', '7th below': '下7度', 'Smart pitch': 'スマートピッチ', 'Match unison, tune the rest': 'ユニゾンは合わせ、他は調律', 'Match unison only': 'ユニゾンだけ合わせる', 'Match all to guide': 'すべてガイドに合わせる',
-  'Target mode': '目標', 'Nearest octave': '最寄りのオクターブ', Absolute: 'ガイドと同じ高さ', Relative: '抑揚だけ', Monotone: '一定の高さ', 'Max diff.': '許すずれ', Target: '強さ', Vibrato: '揺れ', Transpose: '移調', Formant: '声質', Move: '移動', Tune: '音程', 'Phase vocoder': 'フェーズボコーダー', Varispeed: 'バリスピード', Key: 'キー', Any: '指定なし',
+  'Target mode': '目標', 'Nearest octave': '最寄りのオクターブ', Absolute: 'ガイドと同じ高さ', Relative: '抑揚だけ', Monotone: '一定の高さ', 'Max diff.': '許すずれ', Target: '強さ', Vibrato: '揺れ', Transpose: '移調', Formant: '声質', Move: '移動', Tune: '音程', Level: '音量', Split: '分割', Join: '結合', Breath: 'ブレス', Breaths: 'ブレス', Sibilants: '歯擦音', 'Delete saved work': '保存した作業を削除', 'Delete everything?': '本当に削除しますか？', 'Restoring your work…': '前回の作業を読み込んでいます…', 'Autosaved in this browser': 'このブラウザに自動保存済み', 'Open in another tab. Autosave is off here.': '別のタブで開いているため、ここでは自動保存しません。', "Couldn't autosave: ": '自動保存できませんでした：', "Couldn't restore the saved work: ": '前回の作業を読み込めませんでした：', 'Phase vocoder': 'フェーズボコーダー', Varispeed: 'バリスピード', Key: 'キー', Any: '指定なし',
   Chromatic: '半音すべて', Major: 'メジャー', Minor: 'マイナー', 'Harmonic minor': '和声的短音階', 'Melodic minor': '旋律的短音階', 'Major pentatonic': 'メジャーペンタ', 'Minor pentatonic': 'マイナーペンタ', Custom: 'カスタム',
   Language: '言語', 'Export format': '書き出し形式', 'Follow playhead': '再生バーに追従', 'Page by page': 'ページ単位', 'Keep centered': '常に中央', 'Frame rate': 'フレームレート', 'Timecode at start': '先頭のタイムコード', 'Return to start on stop': '停止したら開始位置へ戻る', 'Show hints': 'ヒントを表示',
   'Drop a WAV here': 'ここにWAVをドロップ', 'Drop WAVs here': 'ここにWAVをドロップ（複数可）', 'Drop a WAV or MP3 here': 'ここにWAVやMP3をドロップ', 'Loading…': '読み込んでいます…', 'Exporting…': '書き出しています…', 'Drop the lead vocal on Guide.': '主旋律のWAVを「ガイド」にドロップしてください。', 'Drop harmony vocals on Harmony.': 'ハモリのWAVを「ハモリ」にドロップしてください。',
@@ -494,10 +526,11 @@ const TIPS = [
   ['#play', 'Play or stop. Space', '再生・停止（Space）'], ['#bA,#bB', 'Compare the original with the aligned result', '補正前と補正後を聴き比べる'], ['#loop', 'Repeat the selected notes', '選んだ音の範囲を繰り返す'], ['#time', 'Click to switch: time, bars and beats, SMPTE', 'クリックで切替：時間、小節と拍、SMPTE'],
   ['#bpm,#bar', 'Tempo and beats per bar for the bar ruler', '小節表示に使うテンポと拍数'], ['#kbt', 'Choose the key and the notes pitch correction may use', '曲のキーと、ピッチ補正で使ってよい音を選ぶ'], ['#kb', 'Click keys to allow or block notes', '鍵盤をクリックして使う音を選ぶ'], ['#mm,#mdb', 'Output peak. Click the number to reset it', '出力のピーク。数字をクリックでリセット'], ['#un', 'Undo. Cmd/Ctrl+Z', '元に戻す（⌘Z）'], ['#re', 'Redo. Shift+Cmd/Ctrl+Z', 'やり直す（⇧⌘Z）'], ['#zf', 'Show the whole song', '全体を表示'], ['#zo,#zi', 'Zoom. You can also pinch or Cmd/Ctrl+scroll', '拡大・縮小（ピンチ、⌘+スクロールでも可）'],
   ['.ms:first-of-type', 'Mute', '消音'], ['.ms', 'Solo', 'ソロ'], ['.vol', 'Playback volume. Double-click for 0 dB. Not applied to exports', '再生音量。ダブルクリックで0dB。書き出しには影響しない'], ['.ex', 'Save this track as WAV', 'このトラックをWAVで保存'], ['#save', 'Save every harmony as WAV', 'すべてのハモリをWAVで保存'],
+  ['#nG', 'Volume of the selected notes. All the way down mutes them', '選んだ音の音量。下げきると消音'], ['#spl', 'Split the selected note at the playhead, or at its weakest point. Select neighbours to join them', '選んだ音を再生バーの位置（なければ自然な切れ目）で分割。隣り合う音を選ぶと結合'], ['#gB,#cB', 'Level of every detected breath in all harmonies. Double-click for 0 dB', '全ハモリのブレスの音量をまとめて調整。ダブルクリックで0dB'], ['#gS,#cS', 'Level of every detected s, sh and ts sound in all harmonies. Double-click for 0 dB', '全ハモリのサ行・シャ行・ツなどの音量をまとめて調整。ダブルクリックで0dB'], ['#wipe', 'Clear the screen and delete the audio and edits saved in this browser', '画面を空にし、このブラウザに保存した音声と手直しを消す'],
   ['#nT', 'Move the selected notes in time. Left and right arrow keys also work', '選んだ音を前後に動かす（←→キーでも可）'], ['#nP', 'Shift the pitch of the selected notes. Up and down arrow keys also work', '選んだ音の高さを変える（↑↓キーでも可）'], ['#off', 'Keep the original timing and pitch of the selected notes', '選んだ音を元のタイミングと高さのままにする'], ['#clr', 'Clear your edits on the selected notes, or on the track', '選んだ音（未選択ならトラック全体）の手直しを消す'],
   ['#sS', 'How strongly notes are pulled to the guide', 'ガイドへどれだけ強く寄せるか'], ['#sR', 'How far away a matching note may be', 'どこまで離れたズレを探すか'], ['#sF', 'How finely the harmony may be stretched to follow the guide', 'どれだけ細かく伸縮させて合わせるか'], ['#aC', 'Choose Different for oohs, aahs or other words', 'ウーアーなど、歌詞が違うときは「違う」に'], ['#aE', 'WSOLA: natural for small moves. PSOLA: solo voice. Signalsmith and Phase vocoder: chords and stacked voices. Varispeed: no artifacts, but pitch drifts', 'WSOLA：小さな補正に自然。PSOLA：単独の声向き。Signalsmithとフェーズボコーダー：和音や重ねた声向き。バリスピード：劣化はないが音程が揺れる'],
   ['[data-p=on]', 'Turn pitch correction on or off', 'ピッチ補正のオン・オフ'], ['[data-p=harm]', 'Build this harmony from the guide, following the song key', 'ガイドの音からキーに沿ったハモリの高さを作る'], ['[data-p=smart]', 'What to do with notes that are not in unison with the guide', 'ガイドとユニゾンでない音の扱い'], ['[data-p=target]', 'Which pitch to aim for when matching the guide', 'ガイドに合わせるときに目指す高さ'], ['[data-p=diff]', 'Pitch differences smaller than this are left alone', 'これより小さいずれは直さない'], ['[data-p=amt]', 'How strongly the pitch is pulled to the target', '目標の高さへどれだけ強く寄せるか'], ['[data-p=detail]', '0% keeps the singer’s vibrato, 100% copies the guide’s', '0%で歌った人の揺れを残し、100%でガイドの揺れに合わせる'], ['[data-p=trans]', 'Shift everything up or down after matching', '合わせたあとに全体を上下に移す'], ['[data-p=form]', 'Make the voice sound smaller or larger without changing pitch', '高さを変えずに声を細く・太くする'], ['#sco', 'Where pitch settings apply. Wider choices overwrite narrower ones', 'ピッチ設定をどこに適用するか。広い範囲を変えると個別の設定は上書きされる']
-], CT = { ruler: ['Click to move the playhead', 'クリックで再生位置を移動'], mini: ['Drag to scroll through the song', 'ドラッグで表示位置を移動'], note: ['Drag sideways for timing, up or down for pitch', '横にドラッグでタイミング、縦にドラッグで音程'], edge: ['Drag to stretch the note', 'ドラッグで音を伸縮'], empty: ['Click to move the playhead, drag to select notes', 'クリックで再生位置を移動、ドラッグで音を選択'], keys: ['Blue: guide. Red: harmony. Yellow: selected', '青：ガイド、赤：ハモリ、黄：選んだ音'] };
+], CT = { ruler: ['Click to move the playhead', 'クリックで再生位置を移動'], mini: ['Drag to scroll through the song', 'ドラッグで表示位置を移動'], note: ['Drag sideways for timing, up or down for pitch. Double-click to split', '横にドラッグでタイミング、縦で音程。ダブルクリックで分割'], edge: ['Drag to stretch the note', 'ドラッグで音を伸縮'], empty: ['Click to move the playhead, drag to select notes', 'クリックで再生位置を移動、ドラッグで音を選択'], keys: ['Blue: guide. Red: harmony, darker where sibilant. Grey: breath. Yellow: selected', '青：ガイド、赤：ハモリ（濃い所は歯擦音）、灰：ブレス、黄：選んだ音'] };
 const tipOff = () => { $('tipb').textContent = ''; };
 addEventListener('pointermove', e => {
   if (e.pointerType === 'touch' || !$('tip').checked) return tipOff(); if (e.buttons) return; let t = null;
@@ -506,7 +539,7 @@ addEventListener('pointermove', e => {
   const s = t ? t[$('lang').value === 'ja' ? 1 : 0] : ''; if ($('tipb').textContent !== s) $('tipb').textContent = s;
 }); document.addEventListener('pointerleave', tipOff);
 let toT; const flash = (t, ms = 4500) => { $('toast').textContent = t; $('toast').hidden = false; clearTimeout(toT); toT = setTimeout(() => { $('toast').hidden = true; }, ms); };
-function words() { document.documentElement.lang = $('lang').value; for (const e of $$('[data-t]')) { e._en ??= e.textContent; e.textContent = tr(e._en); } $('play').textContent = tr(playing ? 'Stop' : 'Play'); }
+function words() { document.documentElement.lang = $('lang').value; for (const e of $$('[data-t]')) { e._en ??= e.textContent; e.textContent = tr(e._en); } $('play').textContent = tr(playing ? 'Stop' : 'Play'); wipeOff(); }
 const status = (t, err) => { $('st').textContent = t; $('st').title = t; $('st').className = err ? 'err' : ''; };
 const sgn = v => (Math.round(v) > 0 ? '+' : Math.round(v) < 0 ? '−' : '±') + Math.abs(Math.round(v)), NN = ['C', 'C♯', 'D', 'D♯', 'E', 'F', 'F♯', 'G', 'G♯', 'A', 'A♯', 'B'], nname = m => NN[(Math.round(m) % 12 + 12) % 12] + (Math.floor(Math.round(m) / 12) - 2);
 
@@ -545,15 +578,15 @@ const toBuf = (ch, sr) => { const b = new AudioBuffer({ numberOfChannels: ch.len
 /* 塊の太さに使う、なめらかな音量の輪郭 */
 function env(pk) { const e = new Float32Array(pk.length); for (let i = 0; i < e.length; i++) { let v = 0, n = 0; for (let k = -3; k <= 3; k++) if (pk[i + k] != null) { v += pk[i + k]; n++; } e[i] = Math.min(1, v / n / pk.max) ** .6; } return e; }
 
-const mk = o => Object.assign(o, { mute: false, solo: false, vol: 0 });
-function setGuide(name, buf) { const c = chans(buf), o = guide; guide = mk({ name, buf, notes: [], pk: peaks(c, buf.sampleRate) }); if (o) { guide.vol = o.vol; guide.mute = o.mute; guide.solo = o.solo; } guide.env = env(guide.pk); wk.postMessage({ cmd: 'guide', ver: ++gver, x: mix(c), sr: buf.sampleRate }); tracks.forEach(t => align(t)); }
-function setSong(name, buf) { song = mk({ name, buf, pk: peaks(chans(buf), buf.sampleRate) }); RUL = 52; }
-function addTrack(name, buf) { const c = chans(buf), t = mk({ id: nid++, name, buf, sr: buf.sampleRate, pk: peaks(c, buf.sampleRate), ed: {}, ps: {}, notes: [], ver: 0 }); t.env = env(t.pk); tracks.push(t); wk.postMessage({ cmd: 'track', id: t.id, ch: c, sr: t.sr }); align(t); }
+const mk = o => Object.assign(o, { uid: Date.now().toString(36) + Math.random().toString(36).slice(2), mute: false, solo: false, vol: 0 });
+function setGuide(name, buf, file) { const c = chans(buf), o = guide; guide = mk({ name, buf, file, notes: [], pk: peaks(c, buf.sampleRate) }); if (o) { guide.vol = o.vol; guide.mute = o.mute; guide.solo = o.solo; } guide.env = env(guide.pk); wk.postMessage({ cmd: 'guide', ver: ++gver, x: mix(c), sr: buf.sampleRate }); tracks.forEach(t => align(t)); }
+function setSong(name, buf, file) { song = mk({ name, buf, file, pk: peaks(chans(buf), buf.sampleRate) }); RUL = 52; }
+function addTrack(name, buf, file) { const c = chans(buf), t = mk({ id: nid++, name, buf, file, cuts: {}, sr: buf.sampleRate, pk: peaks(c, buf.sampleRate), ed: {}, ps: {}, notes: [], ver: 0 }); t.env = env(t.pk); tracks.push(t); wk.postMessage({ cmd: 'track', id: t.id, ch: c, sr: t.sr }); align(t); }
 function clearAll() { tracks.forEach(t => wk.postMessage({ cmd: 'drop', id: t.id })); tracks = []; guide = song = null; cur = 0; sel.clear(); pos0 = from0 = 0; undo = []; redo = []; demo = false; }
 let queue = Promise.resolve(); const load = (files, kind) => { files = [...files]; return queue = queue.then(() => load1(files, kind)).catch(e => status(String(e), 1)); };
 async function load1(files, kind) {
   if (!files.length) return; status(tr('Loading…')); const ok = [], ng = []; if (kind === 'song') files = files.slice(0, 1);
-  for (const f of files) try { ok.push([f.name, await decode(f)]); } catch (e) { ng.push(f.name); }
+  for (const f of files) try { const b = new Blob([await f.arrayBuffer()]); ok.push([f.name, await decode(Object.assign(b, { name: f.name })), b]); } catch (e) { ng.push(f.name); }
   if (ok.length) { stop(); if (demo) clearAll(); if (kind === 'guide') { fitted = false; setGuide(...ok.shift()); ok.forEach(o => addTrack(...o)); } else if (kind === 'song') setSong(...ok[0]); else { if (!tracks.length) fitted = false; const n = tracks.length; ok.forEach(o => addTrack(...o)); cur = n; sel.clear(); } if (!fitted) zfit(); ui(); }
   if (ng.length) status(tr("Couldn't read this file. Try a PCM WAV: ") + ng.join(', '), 1); else hint();
 }
@@ -568,6 +601,25 @@ async function gather(d) {
 }
 addEventListener('drop', e => { e.preventDefault(); const z = zone(e), kinds = [...e.dataTransfer.types].join(', '); clearTimeout(dc); dzoff(); gather(e.dataTransfer).then(f => { if (f.length) { flash(tr('Files received: ') + f.length + (f.length < 5 ? ` (${f.map(x => x.name).join(', ')})` : '')); load(f, z); } else flash(tr('This drag contains no audio file. Export the clips as WAV, then drop them from Finder.') + (kinds ? ` [${kinds}]` : ''), 9000); }).catch(x => flash(String(x))); });
 
+/* ---------- 自動保存（このブラウザの IndexedDB） ---------- */
+let saved = false, saveErr = '', locked = false, lockEnd = false, booting = true, saveT, saving = Promise.resolve();
+const rq = r => new Promise((y, n) => { r.onsuccess = () => y(r.result); r.onerror = () => n(r.error); }); let dbP; const db = () => dbP ||= new Promise((y, n) => { const r = indexedDB.open('vocal-align', 1); r.onupgradeneeded = () => { r.result.createObjectStore('audio'); r.result.createObjectStore('work'); }; r.onsuccess = () => y(r.result); r.onerror = () => n(r.error); });
+/* 2つのタブが互いの保存を壊さないよう、書き込むのは1つのタブだけ */
+const lock = !navigator.locks ? Promise.resolve(locked = true) : new Promise(y => { navigator.locks.request('vocal-align', { signal: AbortSignal.timeout(2000) }, () => { locked = true; y(); return new Promise(() => {}); }).catch(y); }); lock.then(() => { lockEnd = true; dirty(); if (!booting && !busy().length) hint(); });
+function dirty() { if (demo || booting || !locked) return; clearTimeout(saveT); saveT = setTimeout(flush, 500); }
+function flush() { clearTimeout(saveT); saveT = 0; if (demo || booting || !locked) return; return saving = saving.then(store).then(() => { saveErr = ''; saved = all().length > 0; }, e => { saveErr = tr("Couldn't autosave: ") + (e?.message || e); }).then(() => { if (!busy().length) hint(); }); }
+async function store() {
+  const pick = o => o && { uid: o.uid, name: o.name, vol: o.vol, mute: o.mute, solo: o.solo }, w = { v: 1, guide: pick(guide), song: pick(song), cur, B: { ...B }, tracks: tracks.map(t => ({ ...pick(t), ps: t.ps, cuts: t.cuts, ed: t.back?.ed || t.ed, notes: (t.back?.notes || t.notes).map(n => ({ a: n.a, b: n.b })) })) }, files = new Map(all().map(o => [o.uid, o.file]));
+  const tx = (await db()).transaction(['audio', 'work'], 'readwrite'), A = tx.objectStore('audio'), done = new Promise((y, n) => { tx.oncomplete = y; tx.onabort = tx.onerror = () => n(tx.error); }); const ks = A.getAllKeys();
+  ks.onsuccess = () => { const have = new Set(ks.result); for (const k of have) if (!files.has(k)) A.delete(k); for (const [k, f] of files) if (!have.has(k)) A.put(f, k); files.size ? tx.objectStore('work').put(w, 'now') : tx.objectStore('work').clear(); }; await done; if (files.size && !saved) navigator.storage?.persist?.().catch(() => {});
+}
+async function restore() {
+  const d = await db(), w = await rq(d.transaction('work').objectStore('work').get('now')); if (!w) return false; status(tr('Restoring your work…')); const get = async o => { const f = await rq(d.transaction('audio').objectStore('audio').get(o.uid)); return [o.name, await decode(Object.assign(f, { name: o.name })), f]; }, put = (o, s) => Object.assign(o, { uid: s.uid, vol: s.vol, mute: s.mute, solo: s.solo });
+  const g = w.guide && await get(w.guide), sg = w.song && await get(w.song), ts = []; for (const t of w.tracks) ts.push([t, await get(t)]); if (!demo) return true; clearAll(); Object.assign(B, w.B); if (g) { setGuide(...g); put(guide, w.guide); } if (sg) { setSong(...sg); put(song, w.song); } for (const [s, x] of ts) { addTrack(...x); const t = put(tracks.at(-1), s); t.ps = s.ps; t.cuts = s.cuts; t.back = { ed: s.ed, notes: s.notes }; } cur = Math.max(0, Math.min(w.cur, tracks.length - 1)); saved = true; return true;
+}
+addEventListener('visibilitychange', () => { if (document.hidden && saveT) flush(); }); addEventListener('pagehide', () => { if (saveT) flush(); });
+let wT; const wipeOff = () => { clearTimeout(wT); $('wipe').dataset.ask = ''; $('wipe').textContent = tr('Delete saved work'); }; $('wipe').onclick = () => { if (!$('wipe').dataset.ask) { $('wipe').dataset.ask = 1; $('wipe').textContent = tr('Delete everything?'); wT = setTimeout(wipeOff, 4000); return; } wipeOff(); stop(); clearAll(); B.br = B.si = 0; ub(); ui(); flush(); };
+
 /* ---------- 計算の受け渡し ---------- */
 let failed = false, fitted = false; const busy = () => tracks.filter(t => t.busy), goals = new Map(), goalOf = h => { const k = gver + '|' + h + '|' + key.map(Number).join(''); if (!goals.has(k)) { if (goals.size > 24) goals.clear(); goals.set(k, goalLine(guide, h, key)); } return goals.get(k); };
 const eff = (t, i) => ({ ...P, ...t?.ps, ...t?.ed[i]?.p }), num = p => ({ on: +p.on === 1, harm: +p.harm, smart: p.smart, target: p.target, diff: +p.diff, amt: p.amt / 100, detail: p.detail / 100, trans: +p.trans });
@@ -575,7 +627,7 @@ function hint() {
   $('save').disabled = !guide || !tracks.length || busy().length > 0; $$('.ex').forEach((d, i) => { const t = tracks[i]; if (t) d.disabled = !!t.busy || !t.out; }); if (failed) return; const b = busy();
   if (!guide) status(tr('Drop the lead vocal on Guide.')); else if (!tracks.length) status(tr('Drop harmony vocals on Harmony.')); else if (b.length) status(`${tr('Processing…')} ${Math.round((b[0].pr || 0) * 100)}%${b.length > 1 ? ` (${b.length})` : ''}`);
   else if (tab === 1 && scope === 'notes' && !sel.size) status(tr('Select notes to adjust them one by one.')); else if (tab === 1 && key.every(Boolean) && +shown().harm) status(tr('Set the song key so the harmony follows the scale.'));
-  else status(demo ? tr('Demo. Drop your own files to replace it.') : '');
+  else status(demo ? tr('Demo. Drop your own files to replace it.') : saveErr ? saveErr : !locked && lockEnd ? tr('Open in another tab. Autosave is off here.') : saved ? tr('Autosaved in this browser') : '', !demo && saveErr);
 }
 const FLEX = [{ how: 'phrase' }, { how: 'note' }, { ms: 100 }, { ms: 35 }, { ms: 20 }];
 function align(t, wait) { failed = false; t.al = true; t.ver++; t.busy = true; clearTimeout(t.tm); if (guide) t.tm = setTimeout(() => wk.postMessage({ cmd: 'align', id: t.id, ver: t.ver, ...FLEX[$('sF').value - 1], range: +$('sR').value, cue: $('aC').value }), wait || 0); hint(); }
@@ -585,14 +637,57 @@ function remap(t) {
   t.form = null; if (S.some((s, i) => +s.on === 1 && +s.form && !t.ed[i]?.off)) { t.form = new Float32Array(t.T); t.notes.forEach((n, i) => { if (+S[i].on === 1 && !t.ed[i]?.off) t.form.fill(+S[i].form, n.a, n.b); }); }
   t.dm = t.notes.map(n => { if (!t.plan) return 0; let s = 0; for (let k = n.a; k < n.b; k++) s += t.plan[k]; return s / (n.b - n.a); });
 }
-function rerender(t, wait) { if (!t.sh) return; remap(t); if (t.al) return; failed = false; t.ver++; t.busy = true; clearTimeout(t.tm); t.tm = setTimeout(() => wk.postMessage({ cmd: 'render', id: t.id, ver: t.ver, map: t.map, plan: t.plan, form: t.form, engine: $('aE').value }), wait || 0); hint(); }
+function rerender(t, wait) { dirty(); if (!t.sh) return; remap(t); shape(t); if (t.al) return; failed = false; t.ver++; t.busy = true; clearTimeout(t.tm); t.tm = setTimeout(() => wk.postMessage({ cmd: 'render', id: t.id, ver: t.ver, map: t.map, plan: t.plan, form: t.form, engine: $('aE').value }), wait || 0); hint(); }
+/* ---------- 音の分割・結合と音量 ---------- */
+/* 自動で見つけた区切り（base）に、手動の分割(1)と結合(-1)を重ねる */
+function rebuild(t) {
+  const out = [], md = (a, b, m) => { const v = Array.from(t.f0.subarray(a, b)).filter(Boolean).sort((x, y) => x - y); return v.length > 4 ? [v[v.length >> 1], false] : [m, true]; };
+  for (const n of t.base) { const p = out.at(-1); if (p && p.ph === n.ph && t.cuts[n.a] === -1) { p.b = n.b; p.mod = 1; } else out.push({ ...n }); }
+  for (const f of Object.keys(t.cuts).filter(f => t.cuts[f] === 1).map(Number).sort((a, b) => a - b)) { const i = out.findIndex(n => f - n.a > 5 && n.b - f > 5); if (i < 0) continue; const n = out[i]; out.splice(i, 1, { ...n, b: f, mod: 1 }, { ...n, a: f, mod: 1 }); }
+  for (const n of out) { if (n.mod && !n.br) [n.m, n.uv] = md(n.a, n.b, n.m); n.si = t.si.filter(([a, b]) => b > n.a && a < n.b).map(([a, b]) => [Math.max(a, n.a), Math.min(b, n.b)]); } return out;
+}
+/* 区切りが変わったとき、手直しを時刻で新しい音へ引き継ぐ */
+function regroup(ed, old, nw) {
+  const out = {}, val = (x, end) => { const i = old.findIndex(n => end ? x > n.a && x <= n.b : x >= n.a && x < n.b), e = ed[i]; return e ? (e.s || 0) + ((e.e || 0) - (e.s || 0)) * (x - old[i].a) / (old[i].b - old[i].a) : 0; };
+  nw.forEach((n, i) => { let bi = -1, bv = 0; old.forEach((o, j) => { const v = Math.min(o.b, n.b) - Math.max(o.a, n.a); if (v > bv) { bv = v; bi = j; } }); const e = { ...JSON.parse(JSON.stringify(ed[bi] || {})) }, s = val(n.a), z = val(n.b, 1); if (s || e.s) e.s = s; if (z || e.e) e.e = z; if (Object.keys(e).length) out[i] = e; }); return out;
+}
+const recut = (t, f) => { push(snap()); const old = t.notes, c = { ...t.cuts }; f(c); t.cuts = c; t.notes = rebuild(t); t.ed = regroup(t.ed, old, t.notes); rerender(t); };
+function split(t, i, f) { const n = t.notes[i]; f = Math.max(n.a + 6, Math.min(n.b - 6, f)); if (n.b - n.a < 12 || !t.sh) return; recut(t, c => { c[f] === -1 ? delete c[f] : c[f] = 1; }); sel = new Set([t.notes.findIndex(n => n.a === f)]); info(); draw(); }
+const chain = t => { const a = [...sel].sort((x, y) => x - y); return a.length > 1 && a.every((v, i) => !i || v === a[i - 1] + 1 && t.notes[v].ph === t.notes[a[0]].ph) ? a : null; };
+function join(t, a) { const at = t.notes[a[0]].a; recut(t, c => { for (const i of a.slice(1)) { const f = t.notes[i].a; c[f] === 1 ? delete c[f] : c[f] = -1; } }); sel = new Set([t.notes.findIndex(n => n.a === at)]); info(); draw(); }
+/* 画面上の位置 → 元の音のコマ */
+const frameAt = (t, n, s) => { let a = n.a, b = n.b; while (b - a > 1) { const m = a + b >> 1; pos(t, m) * FR <= s ? a = m : b = m; } return a; };
+/* いちばん自然な切れ目：音量の谷か、音程の変わり目 */
+function weak(t, n) { const L = n.b - n.a, mean = (a, b) => { let s = 0, c = 0; for (let k = a; k < b; k++) if (t.f0[k]) { s += t.f0[k]; c++; } return c ? s / c : 0; }; let bv = -9, bk = n.a + (L >> 1); for (let k = n.a + Math.ceil(L * .15); k < n.b - L * .15; k++) { const l = mean(Math.max(n.a, k - 16), k - 2), r = mean(k + 2, Math.min(n.b, k + 16)), v = (l && r ? Math.min(3, Math.abs(l - r)) * .4 : 0) - (t.env[k] || 0); if (v > bv) { bv = v; bk = k; } } return bk; }
+$('spl').onclick = () => { const t = T(), a = t && chain(t); if (a) return join(t, a); const i = [...sel][0], n = t?.notes[i]; if (!n) return; const p = now() / FR; split(t, i, p > pos(t, n.a) + 6 && p < pos(t, n.b) - 6 ? frameAt(t, n, now()) : weak(t, n)); };
+$('cv').addEventListener('dblclick', e => { const [x, y] = Pt(e), h = hit(x, y); if (h && h.ti === cur) split(T(), h.i, frameAt(T(), T().notes[h.i], S(x))); });
+/* 元のコマごとの音量（倍率）。全部 0dB なら null */
+const amp = d => d <= -30 ? 0 : 10 ** (d / 20);
+function gainLine(t) {
+  if (!B.si && !t.notes.some((n, i) => t.ed[i]?.g || n.br && B.br)) return null; const T = t.T, g = new Float32Array(T + 1).fill(1), own = new Uint8Array(T + 1); t.notes.forEach(n => own.fill(1, n.a, n.b));
+  t.notes.forEach((n, i) => { const v = amp(t.ed[i]?.g || 0) * (n.br ? amp(B.br) : 1); let a = n.a, b = n.b; if (n.br) { while (a > 0 && n.a - a < 10 && !own[a - 1]) a--; while (b < T && b - n.b < 10 && !own[b]) b++; } g.fill(v, a, b); });
+  if (B.si) for (const [a, b] of t.si) for (let k = a; k < b; k++) g[k] *= amp(B.si); let x = g; for (let p = 0; p < 2; p++) { const y = new Float32Array(T + 1); for (let k = 0; k <= T; k++) { let s = 0; for (let j = -2; j <= 2; j++) s += x[Math.max(0, Math.min(T, k + j))]; y[k] = s / 5; } x = y; } return x;
+}
+const shape = t => { t.gl = t.sh ? gainLine(t) : null; t.ev = t.gl && t.env.map((v, k) => Math.min(1.4, v * (t.gl[k] ?? 1) ** .6)); };
+/* 伸縮後の音に、対応表で時刻を移した音量を掛ける。伸縮の計算はやり直さない */
+function fresh(t) {
+  shape(t); let y = t.raw; if (t.gl) { const o = t.map.o, T = o.length - 1, F = t.sr * FR, N = y[0].length, J = Math.ceil(N / F) + 1, a = new Float32Array(J + 1); let k = 0; for (let j = 0; j <= J; j++) { while (k < T - 1 && o[k + 1] <= j) k++; const q = Math.max(0, Math.min(1, (j - o[k]) / (o[k + 1] - o[k]))); a[j] = j >= o[T] ? 1 : t.gl[k] + (t.gl[k + 1] - t.gl[k]) * q; }
+    y = y.map(c => { const z = new Float32Array(N); for (let i = 0; i < N; i++) { const p = i / F, j = p | 0; z[i] = c[i] * (a[j] + (a[j + 1] - a[j]) * (p - j)); } return z; }); }
+  t.out = toBuf(y, t.sr); t.pk2 = peaks(y, t.sr); hint(); draw(); info(); if (playing) { const p = now(); stop(); pos0 = p; start(); }
+}
+function regain(t, wait = 80) { dirty(); shape(t); clearTimeout(t.gt); t.gt = setTimeout(() => { if (!t.busy && t.raw) fresh(t); }, wait); }
+function loud(t, base, set, d) { const ed = JSON.parse(base); for (const i of set) { const e = ed[i] ||= {}; e.g = Math.max(-30, Math.min(12, (e.g || 0) + d)); } t.ed = ed; }
+const dB = v => +v <= -30 ? '−∞ dB' : (+v > 0 ? '+' : '') + String(+v).replace('-', '−') + ' dB';
+function nzui() { const n = f => tracks.reduce((s, t) => s + f(t), 0); $('nz').hidden = !tracks.length; for (const [i, k, c, l, q] of [['gB', 'br', 'cB', 'Breaths', t => t.notes.filter(n => n.br).length], ['gS', 'si', 'cS', 'Sibilants', t => t.si?.length || 0]]) { $(i).value = B[k]; $(i).nextElementSibling.textContent = dB(B[k]); $(c).textContent = `${tr(l)} (${n(q)})`; } }
+let ng = false; for (const [i, k] of [['gB', 'br'], ['gS', 'si']]) { const e = $(i), set = v => { if (!ng) { push(snap()); ng = true; } B[k] = v; if (!ab) setAB(1); nzui(); tracks.forEach(t => regain(t, 120)); draw(); }; e.oninput = () => set(Math.abs(+e.value) < .8 ? 0 : +e.value); e.onchange = () => { ng = false; }; e.ondblclick = () => { set(0); ng = false; }; }
+
 wk.onmessage = ({ data: m }) => {
   if (m.guide) { if (m.guide === gver && guide) { guide.notes = m.notes; guide.f0 = m.f0; goals.clear(); if (!fitted) zfit(); else vfit(); draw(); } return; }
   const t = tracks.find(t => t.id === m.id); if (!t || m.ver !== t.ver) { if (m.err && !m.id) { failed = true; status(tr('Processing failed: ') + m.err, 1); } return; }
   if (m.prog != null) { t.pr = m.prog; return hint(); }
   if (m.err) { t.busy = false; hint(); failed = true; return status(`${tr('Processing failed: ')}${t.name}: ${m.err}`, 1); }
-  if (m.sh) { t.al = false; const fresh = !t.sh; Object.assign(t, { sh: m.sh, f0: m.f0, notes: m.notes, T: m.T }); rerender(t); if (!fitted) { zfit(); fitted = true; } else if (fresh) vfit(); draw(); info(); return; }
-  t.busy = false; t.pr = 0; t.out = toBuf(m.out, t.sr); t.pk2 = peaks(m.out, t.sr); hint(); draw(); info(); if (playing) { const p = now(); stop(); pos0 = p; start(); }
+  if (m.sh) { t.al = false; const fresh = !t.sh; Object.assign(t, { sh: m.sh, f0: m.f0, base: m.notes, si: m.si, T: m.T }); t.notes = rebuild(t); if (t.back) { t.ed = regroup(t.back.ed, t.back.notes, t.notes); t.back = null; } nzui(); rerender(t); if (!fitted) { zfit(); fitted = true; } else if (fresh) vfit(); draw(); info(); return; }
+  t.busy = false; t.pr = 0; t.raw = m.out; fresh(t);
 };
 wk.onerror = e => { failed = true; status(tr('Processing failed: ') + e.message, 1); };
 
@@ -645,7 +740,7 @@ $('zi').onclick = () => zoom(1.5); $('zo').onclick = () => zoom(1 / 1.5); $('zf'
 /* 1音 = 音量の輪郭を持つ塊 */
 function blob(o, n, at, fill, line, lw, up2 = 0) {
   const a = X(at(n.a) * FR), b = X(at(n.b) * FR); if (b < KEY - 20 || a > cw + 20) return; const y = Y(n.m + up2) + rowH / 2, H = Math.min(30, rowH * 1.25), st = Math.max(1, Math.floor(1.5 / (pps * FR))), up = [];
-  for (let k = n.a; ; k = Math.min(n.b, k + st)) { const q = Math.min(1, (k - n.a + 1) / 4, (n.b - k + 1) / 4); up.push([X(at(k) * FR), Math.max(1.5, (o.env[k] || 0) * H * (.35 + .65 * q))]); if (k >= n.b) break; }
+  for (let k = n.a; ; k = Math.min(n.b, k + st)) { const q = Math.min(1, (k - n.a + 1) / 4, (n.b - k + 1) / 4); up.push([X(at(k) * FR), Math.max(1.5, ((mixA > .5 && o.ev || o.env)[k] || 0) * H * (.35 + .65 * q))]); if (k >= n.b) break; }
   c2.beginPath(); up.forEach(([x, h], i) => i ? c2.lineTo(x, y - h) : c2.moveTo(x, y - h)); for (let i = up.length - 1; i >= 0; i--) c2.lineTo(up[i][0], y + up[i][1]); c2.closePath(); c2.lineJoin = 'round';
   if (fill) { c2.fillStyle = fill; c2.fill(); } if (line) { c2.strokeStyle = line; c2.lineWidth = lw || 1; c2.stroke(); }
 }
@@ -659,11 +754,11 @@ function draw() {
   for (let m = m0; m <= m1; m++) { if (chr ? blk(m) : !key[pc(m)]) { c2.fillStyle = col.row; c2.fillRect(KEY, Y(m), cw, rowH); if (!chr) { c2.fillStyle = col.line; c2.globalAlpha = .3; c2.fillRect(KEY, Y(m), cw, rowH); c2.globalAlpha = 1; } } c2.fillStyle = col.line; c2.globalAlpha = pc(m) === 11 ? .9 : .3; c2.fillRect(KEY, Y(m), cw, 1); c2.globalAlpha = 1; }
   c2.fillStyle = col.line; for (const [s, , big] of tk) c2.fillRect(X(s), RUL, big ? 2 : 1, bot);
   /* ガイドの音の頭：ハモリの頭がここに揃えば合っている */
-  if (guide) { c2.strokeStyle = col.g; c2.lineWidth = 1; c2.setLineDash([3, 4]); c2.globalAlpha = .55; c2.beginPath(); for (const n of guide.notes) if (!n.uv && seen(n)) { const x = Math.round(X(n.a * FR)) + .5; c2.moveTo(x, RUL); c2.lineTo(x, bot); } c2.stroke(); c2.setLineDash([]); c2.globalAlpha = 1; for (const n of guide.notes) if (seen(n)) { blob(guide, n, id, col.gf, col.g); curve(guide, n, id, col.g); } }
-  tracks.forEach((k, i) => { if (i === cur) return; c2.globalAlpha = .38; k.notes.forEach((n, j) => { if (seen(n)) blob(k, n, q => pos(k, q), col.hf, col.h, 1, dy(k, j)); }); c2.globalAlpha = 1; });
+  if (guide) { c2.strokeStyle = col.g; c2.lineWidth = 1; c2.setLineDash([3, 4]); c2.globalAlpha = .55; c2.beginPath(); for (const n of guide.notes) if (!n.uv && seen(n)) { const x = Math.round(X(n.a * FR)) + .5; c2.moveTo(x, RUL); c2.lineTo(x, bot); } c2.stroke(); c2.setLineDash([]); c2.globalAlpha = 1; for (const n of guide.notes) if (seen(n)) { blob(guide, n, id, n.br ? col.line : col.gf, n.br ? col.dim : col.g); curve(guide, n, id, col.g); } }
+  tracks.forEach((k, i) => { if (i === cur) return; c2.globalAlpha = .38; k.notes.forEach((n, j) => { if (seen(n)) blob(k, n, q => pos(k, q), n.br ? col.line : col.hf, n.br ? col.dim : col.h, 1, dy(k, j)); }); c2.globalAlpha = 1; });
   if (t) t.notes.forEach((n, i) => {
     if (!seen(n)) return; const s = sel.has(i), at = q => pos(t, q); if (s && mixA > .5) { c2.setLineDash([3, 3]); c2.globalAlpha = .7; blob(t, n, id, null, col.dim); c2.setLineDash([]); c2.globalAlpha = 1; }
-    c2.globalAlpha = n.uv ? .55 : 1; blob(t, n, at, s ? col.sel : col.hf, s ? col.ink : col.h, s ? 2 : 1, dy(t, i)); curve(t, n, at, s ? '#17161b' : col.bg, t.plan); c2.globalAlpha = 1;
+    c2.globalAlpha = n.uv && !n.br ? .55 : 1; blob(t, n, at, s ? col.sel : n.br ? col.line : col.hf, s ? col.ink : n.br ? col.dim : col.h, s ? 2 : 1, dy(t, i)); if (!n.br) for (const [a, b] of n.si) blob(t, { a, b, m: n.m }, at, s ? col.dim : col.h, null, 0, dy(t, i)); curve(t, n, at, s ? '#17161b' : col.bg, t.plan); c2.globalAlpha = 1;
     if (s && t.map && sel.size < 9) { const v = (t.map.o[n.a] - n.a) * FR * 1000, tx = sgn(v) + ' ms' + (t.plan && Math.abs(t.dm[i]) >= .005 ? '  ' + sgn(t.dm[i] * 100) + ' ct' : ''), w = c2.measureText(tx).width + 8, x = X(at(n.a) * FR), y = Y(n.m + dy(t, i)) - Math.min(30, rowH * 1.25) + rowH / 2 - 13; c2.fillStyle = col.ink; c2.beginPath(); c2.roundRect(x, y - 9, w, 18, 4); c2.fill(); c2.fillStyle = col.bg; c2.fillText(tx, x + 4, y + 1); }
   });
   /* ハモリと重なっても見えるよう、ガイドの輪郭と音程の線は最前面にも描く */
@@ -687,8 +782,8 @@ function hit(x, y) {
   if (y < RUL || y > chh - MINI || x < KEY) return null;
   for (const ti of [cur, ...tracks.keys()]) { const t = tracks[ti]; if (!t) continue; for (let i = 0; i < t.notes.length; i++) { const n = t.notes[i], a = X(pos(t, n.a) * FR), b = X(pos(t, n.b) * FR), c = Y(n.m + dy(t, i)) + rowH / 2; if (x >= a - 3 && x <= b + 3 && Math.abs(y - c) < Math.min(26, Math.max(11, rowH))) { const z = Math.min(9, (b - a) / 4); return { ti, i, edge: x < a + z ? 's' : x > b - z ? 'e' : '' }; } } } return null;
 }
-const snap = () => JSON.stringify({ P, key, tr: tracks.map(t => [t.id, t.ed, t.ps]) }), push = s => { undo.push(s); if (undo.length > 200) undo.shift(); redo = []; ub(); }, ub = () => { $('un').disabled = !undo.length; $('re').disabled = !redo.length; };
-function hist(back) { const a = back ? undo : redo, b = back ? redo : undo, s = a.pop(); if (!s) return; b.push(snap()); const d = JSON.parse(s); Object.assign(P, d.P); key = d.key; for (const [i, ed, ps] of d.tr) { const t = tracks.find(t => t.id === i); if (t) { t.ed = ed; t.ps = ps; } } keep(); keyUI(); tracks.forEach(t => rerender(t)); info(); draw(); }
+const snap = () => JSON.stringify({ P, key, B, tr: tracks.map(t => [t.id, t.ed, t.ps, t.cuts]) }), push = s => { undo.push(s); if (undo.length > 200) undo.shift(); redo = []; ub(); }, ub = () => { $('un').disabled = !undo.length; $('re').disabled = !redo.length; };
+function hist(back) { const a = back ? undo : redo, b = back ? redo : undo, s = a.pop(); if (!s) return; b.push(snap()); const d = JSON.parse(s); Object.assign(P, d.P); Object.assign(B, d.B); key = d.key; const at = T()?.notes, on = [...sel].map(i => at?.[i]?.a); for (const [i, ed, ps, cuts] of d.tr) { const t = tracks.find(t => t.id === i); if (t) { t.ed = ed; t.ps = ps; t.cuts = cuts; if (t.base) t.notes = rebuild(t); } } sel = new Set(on.map(a => T().notes.findIndex(n => n.a === a)).filter(i => i >= 0)); nzui(); keep(); keyUI(); tracks.forEach(t => rerender(t)); info(); draw(); }
 $('un').onclick = () => hist(true); $('re').onclick = () => hist(false);
 /* 境目を共有する隣の音にも同じ量を書き込み、つながりを保つ */
 function shift(t, base, set, ms, edge) {
@@ -710,7 +805,7 @@ cv.onpointermove = e => {
   else if (drag.k === 'pan') { if (Math.hypot(x - drag.x, y - drag.y) > 5) { drag.mv = 1; held = true; } x0 = drag.x0 - (x - drag.x) / pps; top0 = drag.top0 + (y - drag.y) / rowH; clampV(); draw(); }
   else if (drag.k === 'note') {
     const dx = x - drag.x, dv = y - drag.y; if (!T()?.sh || !sel.size || !drag.mv && Math.max(Math.abs(dx), Math.abs(dv)) < 4) return; if (!drag.mv) { drag.mv = drag.edge || Math.abs(dx) >= Math.abs(dv) ? 'x' : 'y'; if (!ab) setAB(1); }
-    if (drag.mv === 'x') shift(T(), drag.ed, sel, dx / pps * 1000, drag.edge); else bend(T(), drag.ed, sel, e.altKey ? Math.round(-dv / rowH * 100) : Math.round(-dv / rowH) * 100); remap(T()); info(); draw();
+    if (drag.mv === 'x') shift(T(), drag.ed, sel, dx / pps * 1000, drag.edge); else if (!T().notes[drag.h.i].br) bend(T(), drag.ed, sel, e.altKey ? Math.round(-dv / rowH * 100) : Math.round(-dv / rowH) * 100); remap(T()); info(); draw();
   }
   else if (Math.hypot(x - drag.x, y - drag.y) > 4 || drag.box) { const b = drag.box = [Math.min(x, drag.x), Math.min(y, drag.y), Math.max(x, drag.x), Math.max(y, drag.y)], t = T(); sel = new Set(drag.keep); t?.notes.forEach((n, i) => { const c = Y(n.m + dy(t, i)) + rowH / 2; if (X(pos(t, n.b) * FR) > b[0] && X(pos(t, n.a) * FR) < b[2] && c > b[1] - 6 && c < b[3] + 6) sel.add(i); }); info(); draw(); }
 };
@@ -723,8 +818,8 @@ cv.addEventListener('wheel', e => { e.preventDefault(); const u = e.deltaMode ? 
 const unset = (t, i) => { const ad = j => t.notes[j] && t.notes[j].ph === t.notes[i].ph; delete t.ed[i]; if (ad(i - 1) && t.ed[i - 1]) t.ed[i - 1].e = 0; if (ad(i + 1) && t.ed[i + 1]) t.ed[i + 1].s = 0; };
 const act = f => { const t = T(); if (!t?.sh) return; push(snap()); f(t); rerender(t, 120); info(); draw(); }, nudge = ms => sel.size && act(t => shift(t, JSON.stringify(t.ed), sel, ms)), semi = c => sel.size && act(t => bend(t, JSON.stringify(t.ed), sel, c));
 /* 選んだ音を動かすノブ：つまみを動かした分だけ、元の手直しに上乗せする */
-let nk = null; const noteKnob = (i, f) => { const k = $(i); k.addEventListener('input', () => { const t = T(); if (!t?.sh || !sel.size) return; if (!nk) { nk = { ed: JSON.stringify(t.ed), v0: k._v0 }; push(snap()); } f(t, nk.ed, sel, +k.value - nk.v0); if (!ab) setAB(1); rerender(t, 120); info(); draw(); }); k.addEventListener('change', () => { nk = null; info(); }); };
-$('off').onclick = () => act(t => { const v = ![...sel].every(i => t.ed[i]?.off); for (const i of sel) { unset(t, i); if (v) t.ed[i] = { off: true, s: 0, e: 0 }; } }); $('clr').onclick = () => act(t => { if (sel.size) for (const i of sel) unset(t, i); else t.ed = {}; });
+let nk = null; const noteKnob = (i, f, go = t => rerender(t, 120)) => { const k = $(i); k.addEventListener('input', () => { const t = T(); if (!t?.sh || !sel.size) return; if (!nk) { nk = { ed: JSON.stringify(t.ed), v0: k._v0 }; push(snap()); } f(t, nk.ed, sel, +k.value - nk.v0); if (!ab) setAB(1); go(t); info(); draw(); }); k.addEventListener('change', () => { nk = null; info(); }); };
+$('off').onclick = () => act(t => { const v = ![...sel].every(i => t.ed[i]?.off); for (const i of sel) { const g = t.ed[i]?.g; unset(t, i); if (v) t.ed[i] = { off: true, s: 0, e: 0 }; if (g) (t.ed[i] ||= {}).g = g; } }); $('clr').onclick = () => act(t => { if (sel.size) for (const i of sel) unset(t, i); else { t.ed = {}; t.cuts = {}; t.notes = rebuild(t); } });
 addEventListener('keydown', e => {
   const el = e.target, k = e.key, cmd = e.metaKey || e.ctrlKey, ar = /^Arrow/.test(k); if (el.matches('select,input[type=text],input[type=number]') || el.type === 'range' && ar) return;
   if (k === ' ') { e.preventDefault(); if (el.tagName === 'BUTTON') el.blur(); if (!e.repeat) toggle(); } else if (cmd && k.toLowerCase() === 'z') { e.preventDefault(); hist(!e.shiftKey); } else if (cmd && k.toLowerCase() === 'a') { e.preventDefault(); sel = new Set(T()?.notes.keys() || []); info(); draw(); }
@@ -744,21 +839,21 @@ function knob(k, def, text) {
 }
 /* ---------- パネル ---------- */
 function info() {
-  const t = T(), n = sel.size, has = n && t?.map; $('off').disabled = !has; for (const [i, f] of [['nT', e => e?.s], ['nP', e => e?.t]]) { const k = $(i); k.disabled = !has; k.closest('.set').classList.toggle('no', !has); if (!nk) { k.value = has ? [...sel].reduce((q, j) => q + (f(t.ed[j]) || 0), 0) / n : 0; k._v0 = +k.value; } k._p(); } $('clr').disabled = !t || !Object.keys(t.ed).length; ub(); pui(); if (!busy().length) hint();
-  if (!has) { $('info').textContent = t?.notes.length ? `${t.notes.length} ${tr('notes')}` : tr('No notes yet'); $('off').setAttribute('aria-pressed', false); return; }
-  const a = [...sel], v = a.reduce((s, i) => s + (t.map.o[t.notes[i].a] - t.notes[i].a), 0) / n * FR * 1000, off = a.every(i => t.ed[i]?.off), h = a.some(i => { const e = t.ed[i]; return e && (e.s || e.e || e.t || e.p); }), c = a.reduce((s, i) => s + t.dm[i], 0) / n * 100; $('off').setAttribute('aria-pressed', off);
-  $('info').textContent = (n === 1 ? nname(t.notes[a[0]].m + t.dm[a[0]]) : `${n} ${tr('notes')}`) + `\n${sgn(v)} ms${t.plan ? `\n${sgn(c)} ct` : ''}` + (off ? `\n${tr('protected')}` : h ? `\n${tr('edited')}` : a.every(i => t.notes[i].solo) ? `\n${tr('no guide here')}` : '');
+  const t = T(), n = sel.size, has = n && t?.map; $('off').disabled = !has; for (const [i, f] of [['nT', e => e?.s], ['nP', e => e?.t], ['nG', e => e?.g]]) { const k = $(i); k.disabled = !has; k.closest('.set').classList.toggle('no', !has); if (!nk) { k.value = has ? [...sel].reduce((q, j) => q + (f(t.ed[j]) || 0), 0) / n : 0; k._v0 = +k.value; } k._p(); } $('clr').disabled = !t || !Object.keys(t.ed).length && !Object.keys(t.cuts).length; const jn = has && chain(t); $('spl').textContent = tr(jn ? 'Join' : 'Split'); $('spl').disabled = !(jn || has && n === 1 && (q => q.b - q.a > 11)(t.notes[[...sel][0]])); ub(); pui(); if (!busy().length) hint();
+  if (!has) { $('info').textContent = t?.notes.length ? `${t.notes.filter(n => !n.br).length} ${tr('notes')}` : tr('No notes yet'); $('off').setAttribute('aria-pressed', false); return; }
+  const a = [...sel], v = a.reduce((s, i) => s + (t.map.o[t.notes[i].a] - t.notes[i].a), 0) / n * FR * 1000, off = a.every(i => t.ed[i]?.off), h = a.some(i => { const e = t.ed[i]; return e && (e.s || e.e || e.t || e.p || e.g); }), c = a.reduce((s, i) => s + t.dm[i], 0) / n * 100; $('off').setAttribute('aria-pressed', off);
+  $('info').textContent = (n === 1 && t.notes[a[0]].br ? tr('Breath') : n === 1 ? nname(t.notes[a[0]].m + t.dm[a[0]]) : `${n} ${tr('notes')}`) + `\n${sgn(v)} ms${t.plan ? `\n${sgn(c)} ct` : ''}` + (off ? `\n${tr('protected')}` : h ? `\n${tr('edited')}` : a.every(i => t.notes[i].solo) ? `\n${tr('no guide here')}` : '');
 }
 const bt = (tx, f, l, c) => { const b = el('button', c, tx); b.onclick = f; b.setAttribute('aria-label', l); return b; };
 /* ミキサーのフェーダーと同じ対数的なカーブ：右端 +6dB、約8割の位置が 0dB、半分で −12dB */
 const fader = db => 100 * Math.cbrt(10 ** (db / 20) / 2);
 function card(o, cls, pick, extra) {
-  const d = el('div', 'card ' + cls), a = el('div', 'r'), b = el('div', 'r'), nm = pick ? bt(o.name, pick, o.name, 'nm') : el('div', 'nm', o.name); nm.title = o.name; const ms = (tx, k, l) => { const x = bt(tx, () => { o[k] = !o[k]; x.setAttribute('aria-pressed', o[k]); levels(); }, l + ' ' + o.name, 'ms'); x.setAttribute('aria-pressed', o[k]); return x; };
-  const v = el('div', 'vol'), s = el('input'), m = el('div', 'mt'), lab = () => { const d = Math.round(o.vol * 10) / 10; s._db = (o.vol === -Infinity ? '−∞' : (d > 0 ? '+' : '') + String(d).replace('-', '−')) + ' dB'; s.setAttribute('aria-valuetext', s._db); }; s.type = 'range'; s.min = 0; s.max = 100; s.step = .1; s.value = fader(o.vol); s.setAttribute('aria-label', 'Volume ' + o.name); s.oninput = () => { o.vol = +s.value ? 20 * Math.log10(2 * (s.value / 100) ** 3) : -Infinity; if (Math.abs(o.vol) < .35) o.vol = 0; lab(); levels(); status(`${o.name}: ${s._db}`); }; s.onchange = hint; s.ondblclick = () => { s.value = fader(0); s.oninput(); }; lab(); o.mel = el('i'); m.append(o.mel); v.append(s, m);
+  const d = el('div', 'card ' + cls), a = el('div', 'r'), b = el('div', 'r'), nm = pick ? bt(o.name, pick, o.name, 'nm') : el('div', 'nm', o.name); nm.title = o.name; const ms = (tx, k, l) => { const x = bt(tx, () => { o[k] = !o[k]; x.setAttribute('aria-pressed', o[k]); levels(); dirty(); }, l + ' ' + o.name, 'ms'); x.setAttribute('aria-pressed', o[k]); return x; };
+  const v = el('div', 'vol'), s = el('input'), m = el('div', 'mt'), lab = () => { const d = Math.round(o.vol * 10) / 10; s._db = (o.vol === -Infinity ? '−∞' : (d > 0 ? '+' : '') + String(d).replace('-', '−')) + ' dB'; s.setAttribute('aria-valuetext', s._db); }; s.type = 'range'; s.min = 0; s.max = 100; s.step = .1; s.value = fader(o.vol); s.setAttribute('aria-label', 'Volume ' + o.name); s.oninput = () => { o.vol = +s.value ? 20 * Math.log10(2 * (s.value / 100) ** 3) : -Infinity; if (Math.abs(o.vol) < .35) o.vol = 0; lab(); levels(); status(`${o.name}: ${s._db}`); }; s.onchange = () => { hint(); dirty(); }; s.ondblclick = () => { s.value = fader(0); s.oninput(); }; lab(); o.mel = el('i'); m.append(o.mel); v.append(s, m);
   a.append(nm, ms('M', 'mute', 'Mute'), ms('S', 'solo', 'Solo')); b.append(v, ...extra); d.append(a, b); return d;
 }
 function ui() {
-  const none = tx => el('p', 'hint', tr(tx)); $('gc').replaceChildren(guide ? card(guide, 'gd', null, []) : none('Drop a WAV here')); $('sc').replaceChildren(song ? card(song, 'sg', null, [bt(tr('Delete'), () => { stop(); song = null; RUL = 24; clampV(); levels(); ui(); }, 'Delete song')]) : none('Drop a WAV or MP3 here'));
+  dirty(); nzui();  const none = tx => el('p', 'hint', tr(tx)); $('gc').replaceChildren(guide ? card(guide, 'gd', null, []) : none('Drop a WAV here')); $('sc').replaceChildren(song ? card(song, 'sg', null, [bt(tr('Delete'), () => { stop(); song = null; RUL = 24; clampV(); levels(); ui(); }, 'Delete song')]) : none('Drop a WAV or MP3 here'));
   $('trs').replaceChildren(...tracks.map((k, i) => card(k, i === cur ? 'cur' : '', () => { cur = i; sel.clear(); ui(); }, [bt(tr('Export'), () => saveAll([k]), 'Export ' + k.name, 'ex'), bt(tr('Delete'), () => { stop(); wk.postMessage({ cmd: 'drop', id: k.id }); tracks.splice(i, 1); if (i < cur || cur >= tracks.length) cur = Math.max(0, cur - 1); sel.clear(); clampV(); levels(); ui(); }, 'Delete ' + k.name)]))); if (!tracks.length) $('trs').append(none('Drop WAVs here'));
   requestAnimationFrame(meters); $('play').disabled = !all().length; info(); hint(); draw();
 }
@@ -770,7 +865,7 @@ function pui() {
   const v = shown(), dead = scope === 'notes' && !sel.size || scope === 'track' && !T(); $$('[data-s]').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === scope));
   for (const c of $$('[data-p]')) { const k = c.dataset.p, l = c.closest('.set'), no = dead || k !== 'on' && +v.on !== 1 || l.classList.contains('sung') && +v.harm !== 0; if (document.activeElement !== c || c.tagName === 'SELECT' || c.value !== String(v[k])) c.value = v[k]; c.disabled = no; l.classList.toggle('no', no); c._p?.(); }
 }
-for (const [k, f] of Object.entries(UN)) knob($$(`[data-p=${k}]`)[0], P[k], f); knob($('sS'), 100, v => v + '%'); knob($('sR'), 300, v => '±' + v + ' ms'); knob($('nT'), 0, v => sgn(+v) + ' ms'); knob($('nP'), 0, v => sgn(+v) + ' ct'); noteKnob('nT', shift); noteKnob('nP', bend);
+for (const [k, f] of Object.entries(UN)) knob($$(`[data-p=${k}]`)[0], P[k], f); knob($('sS'), 100, v => v + '%'); knob($('sR'), 300, v => '±' + v + ' ms'); knob($('nT'), 0, v => sgn(+v) + ' ms'); knob($('nP'), 0, v => sgn(+v) + ' ct'); noteKnob('nT', shift); noteKnob('nP', bend); knob($('nG'), 0, dB); noteKnob('nG', loud, t => regain(t));
 $$('[data-s]').forEach(b => { b.onclick = () => { scope = b.dataset.s; pui(); hint(); }; }); let gest = false;
 for (const c of $$('[data-p]')) {
   c.addEventListener('input', () => {
@@ -832,7 +927,7 @@ function sing(notes, up, len, sr) {
   const N = [[.5, .42, 64, 's', 'a'], [.92, .4, 67, 'k', 'u'], [1.32, .4, 69, 't', 'a'], [1.72, 1.1, 71, '', 'o'], [3.5, .38, 71, 't', 'e'], [3.88, .4, 69, 's', 'i'], [4.28, .42, 67, 'k', 'a'], [4.7, 1.2, 64, 't', 'o'], [6.6, .4, 67, 's', 'e'], [7, .4, 69, 'k', 'i'], [7.4, .4, 72, 't', 'a'], [7.8, 1.6, 71, 's', 'o']];
   const S = [.11, .13, .08, .1, -.09, -.06, -.1, -.07, .05, .13, .09, .14, .02], sr = 44100, buf = x => toBuf([x], sr);
   const H = N.map((n, i) => { const t = n[0] + S[i], e = n[0] + n[1] + (N[i + 1] && N[i + 1][0] - n[0] - n[1] < .1 ? S[i + 1] : S[i] * -1.2); return [t, e - t, n[2], n[3], n[4]]; });
-  words(); labels(); keyUI(); colors(); setGuide('Demo lead', buf(sing(N, 0, 10, sr))); addTrack('Demo harmony', buf(sing(H, 4, 10, sr))); ui();
+  words(); labels(); keyUI(); colors(); const show = () => { setGuide('Demo lead', buf(sing(N, 0, 10, sr))); addTrack('Demo harmony', buf(sing(H, 4, 10, sr))); ui(); }; restore().then(ok => { booting = false; if (ok) ui(); else if (demo && !all().length) show(); }, e => { booting = false; if (!all().length) show(); status(tr("Couldn't restore the saved work: ") + (e?.message || e), 1); });
 }
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change', colors); document.fonts?.ready.then(draw);
 }
